@@ -1,0 +1,13 @@
+{
+  "version": "2.26",
+  "date": "2026-12-12",
+  "download": "https://github.com/konvlachos/hertzion-updates",
+  "notes": [
+    "On-air check and off-air alarm (FM-DX webserver or RTL-SDR)",
+    "Windows: one settings folder, installer, update check"
+  ],
+  "notes_gr": [
+    "Έλεγχος στον αέρα και συναγερμός εκτός αέρα (FM-DX webserver ή RTL-SDR)",
+    "Windows: ένας φάκελος ρυθμίσεων, πρόγραμμα εγκατάστασης, έλεγχος ενημερώσεων"
+  ]
+}
