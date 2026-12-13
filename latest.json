@@ -1,13 +1,15 @@
 {
-  "version": "2.26",
-  "date": "2026-12-12",
+  "version": "2.29",
+  "date": "2026-12-13",
   "download": "https://github.com/konvlachos/hertzion-updates",
   "notes": [
-    "On-air check and off-air alarm (FM-DX webserver or RTL-SDR)",
-    "Windows: one settings folder, installer, update check"
+    "Enhanced RadioText (eRT) with the RadioText's modes: Static, Cycle messages, + Now Playing, Now Playing (song title)",
+    "On-air log: every RadioText, eRT and song, and whether the receiver decoded it; campaigns confirmed in eRT",
+    "Licence keys and licence agreement (30-day trial)"
   ],
   "notes_gr": [
-    "Έλεγχος στον αέρα και συναγερμός εκτός αέρα (FM-DX webserver ή RTL-SDR)",
-    "Windows: ένας φάκελος ρυθμίσεων, πρόγραμμα εγκατάστασης, έλεγχος ενημερώσεων"
+    "Βελτιωμένο RadioText (eRT) με τις λειτουργίες του RadioText: Σταθερό, Εναλλαγή μηνυμάτων, + Τώρα παίζει, Τώρα παίζει (τίτλος τραγουδιού)",
+    "Ημερολόγιο αέρα: κάθε RadioText, eRT και τραγούδι, και αν το αποκωδικοποίησε ο δέκτης· καμπάνιες επιβεβαιωμένες στο eRT",
+    "Κλειδιά άδειας χρήσης και άδεια χρήσης (δοκιμή 30 ημερών)"
   ]
 }
