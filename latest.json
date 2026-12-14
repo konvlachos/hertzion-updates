@@ -30,12 +30,6 @@
       "size": 140927792,
       "sha256": "f4dc392d20120ea34b4c4c68aae7c2c3dee2645126f319d16cce40ded0b509e7",
       "sig": "j9DbiDac8m+hU4FHaw9LqCgkARQtQ1EljKaEM5NRj0hIVGWmMu3qOH8eARVGO34/f+VWb3GY0rk4O76b6y3DCQ=="
-    },
-    "source": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.31/Hertzion-2.31-source.zip",
-      "size": 467985,
-      "sha256": "6c0d2beec3a39fdc5d705121dbe5ae8265f3e7f403c1ed1f7a63026247f98c26",
-      "sig": "TKds/UP9LvP24j4MaVqcrMbB+hvHQJz3Q31O9q7nxTWbDqI71QLc2ivyjquyE09VJ+hON/0X1278LpmANiB5CA=="
     }
   }
 }
