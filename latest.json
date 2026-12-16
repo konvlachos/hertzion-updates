@@ -1,35 +1,31 @@
 {
-  "version": "2.31",
-  "date": "2026-12-13",
-  "download": "https://github.com/konvlachos/hertzion-updates/releases/tag/v2.31",
+  "version": "2.32",
+  "date": "2026-12-16",
+  "download": "https://github.com/konvlachos/hertzion-updates/releases/tag/v2.32",
   "notes": [
-    "Self-update: Hertzion installs new versions itself (signed by the seller), optionally at night",
-    "Ready-made programs: Windows Setup and a Linux program - no Python needed",
-    "eRT: your eRT text cycles with the song in Cycle messages + Now Playing"
+    "Licence agreement: names the seller in full (address in Livadeia, VAT number, e-mail); still version 1.0, nothing to accept again"
   ],
   "notes_gr": [
-    "Αυτόματη ενημέρωση: το Hertzion εγκαθιστά μόνο του τις νέες εκδόσεις (υπογεγραμμένες από τον πωλητή), προαιρετικά τη νύχτα",
-    "Έτοιμα προγράμματα: Setup για Windows και πρόγραμμα Linux - χωρίς Python",
-    "eRT: το κείμενο eRT εναλλάσσεται με το τραγούδι στο Εναλλαγή μηνυμάτων + Τώρα παίζει"
+    "Σύμβαση άδειας: αναφέρει πλήρως τον πωλητή (διεύθυνση στη Λιβαδειά, ΑΦΜ, e-mail)· παραμένει έκδοση 1.0, τίποτα για νέα αποδοχή"
   ],
   "files": {
     "windows-setup": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.31/Hertzion-Setup-2.31.exe",
-      "size": 117109812,
-      "sha256": "3e0e2f631675ce6a394deef6d28d16aea9b7739fa657358258e44dcc43beb023",
-      "sig": "ZLowlBgrIRRI4QYANEphrlVy2edt0gAE9bC93zD7/M8D7TNihn7ECIUOe6Uz6dK/DgocTmcRlrGlo6ZcZ5ctAg=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.32/Hertzion-Setup-2.32.exe",
+      "size": 117109194,
+      "sha256": "6f34273a94c8202c3314e4b5c377d434d8ecc1ae6056ef0af2c2d5a59601fca3",
+      "sig": "5lQlHnKgMJuqpmL/g4jtfCtJoX1+o6hvI86xRL0iE7JePr1zkjcViLiZsjgXdD+FsgCKm1hxZ93z8w0Sw73dAw=="
     },
     "windows-exe": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.31/Hertzion-2.31-windows.exe",
-      "size": 116077578,
-      "sha256": "03ecc5b52d20cc5ba763141df26b27f45144977b28dff94f2e53d7e712241a6f",
-      "sig": "WL7H/M0xi/KUqbjWkp/yFprGS9iDfLb38CqUXyeLUMLkchkh4rxHhn4DnqaNLHP83EoL0WPF/NojJ9n5of15Aw=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.32/Hertzion-2.32-windows.exe",
+      "size": 116077709,
+      "sha256": "28e87d5abd2df163604e41f67b65ce9a19d0935991777e33eb4e3322a76f937d",
+      "sig": "MURYE+J9oNs6TbaH80oP3tCUhhur7FH317B7KrQKf4NOfhOUJgYqhsYxat3oCwpspx5g0r3xc9alFQOBWgC8Cw=="
     },
     "linux-x86_64": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.31/Hertzion-2.31-linux-x86_64",
-      "size": 140927792,
-      "sha256": "f4dc392d20120ea34b4c4c68aae7c2c3dee2645126f319d16cce40ded0b509e7",
-      "sig": "j9DbiDac8m+hU4FHaw9LqCgkARQtQ1EljKaEM5NRj0hIVGWmMu3qOH8eARVGO34/f+VWb3GY0rk4O76b6y3DCQ=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.32/Hertzion-2.32-linux-x86_64",
+      "size": 140926096,
+      "sha256": "7181fe0612b9b97a7857e8b334116c9b12e6335c15b39a2f9c0e44953f3162c4",
+      "sig": "87r04VuT4igx9U5M6FPGvAg7SSVDRkEFM0Apq+AhABYMdODds5+ycS+5mH0ku81VQjHvUE9zGYafgcmDewVzAA=="
     }
   }
 }
