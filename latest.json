@@ -1,31 +1,35 @@
 {
-  "version": "2.32",
-  "date": "2026-12-16",
-  "download": "https://github.com/konvlachos/hertzion-updates/releases/tag/v2.32",
+  "version": "2.33",
+  "date": "2026-12-19",
+  "download": "https://github.com/konvlachos/hertzion-updates/releases/tag/v2.33",
   "notes": [
-    "Licence agreement: names the seller in full (address in Livadeia, VAT number, e-mail); still version 1.0, nothing to accept again"
+    "No sound processing any more: Hertzion makes the FM stereo signal and the RDS and leaves the sound as it comes in. The Processing modes, the stereo width and the loudness target are gone",
+    "Kept, because the FM signal needs them: pre-emphasis, the peak limiter, the 15 kHz low-pass and the MPX power limiter (BS.412)",
+    "IF YOU USE the Processing modes: the level on air may change after the update. Check \"Programme audio\" and the deviation; the Log says so at the start. With processing off, the output is the same as in 2.32"
   ],
   "notes_gr": [
-    "Σύμβαση άδειας: αναφέρει πλήρως τον πωλητή (διεύθυνση στη Λιβαδειά, ΑΦΜ, e-mail)· παραμένει έκδοση 1.0, τίποτα για νέα αποδοχή"
+    "Χωρίς επεξεργασία ήχου πλέον: το Hertzion φτιάχνει το στερεοφωνικό σήμα FM και το RDS και αφήνει τον ήχο όπως έρχεται. Έφυγαν οι τρόποι επεξεργασίας, το εύρος stereo και ο στόχος έντασης",
+    "Έμειναν, γιατί τα χρειάζεται το σήμα FM: προέμφαση, limiter κορυφών, φίλτρο 15 kHz και περιοριστής ισχύος MPX (BS.412)",
+    "ΑΝ ΧΡΗΣΙΜΟΠΟΙΕΙΤΕ τους τρόπους επεξεργασίας: η στάθμη στον αέρα μπορεί να αλλάξει μετά την ενημέρωση. Ελέγξτε τον «Ήχο προγράμματος» και την απόκλιση· το γράφει και το Log στην εκκίνηση. Με κλειστή την επεξεργασία, η έξοδος είναι ίδια με της 2.32"
   ],
   "files": {
     "windows-setup": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.32/Hertzion-Setup-2.32.exe",
-      "size": 117109194,
-      "sha256": "6f34273a94c8202c3314e4b5c377d434d8ecc1ae6056ef0af2c2d5a59601fca3",
-      "sig": "5lQlHnKgMJuqpmL/g4jtfCtJoX1+o6hvI86xRL0iE7JePr1zkjcViLiZsjgXdD+FsgCKm1hxZ93z8w0Sw73dAw=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.33/Hertzion-Setup-2.33.exe",
+      "size": 117100829,
+      "sha256": "2a0f962f7362f47ca82e2f645265afb842b80b9bab2635f7b8328c918a85e81a",
+      "sig": "4mecBVKxBVzpZPCmkEMRnYlDpPKXxt8pwAKnH/UgGUWKkm6Fwi2utlLopLYGSqZroGxsiZniU9pERH9NYMZxAg=="
     },
     "windows-exe": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.32/Hertzion-2.32-windows.exe",
-      "size": 116077709,
-      "sha256": "28e87d5abd2df163604e41f67b65ce9a19d0935991777e33eb4e3322a76f937d",
-      "sig": "MURYE+J9oNs6TbaH80oP3tCUhhur7FH317B7KrQKf4NOfhOUJgYqhsYxat3oCwpspx5g0r3xc9alFQOBWgC8Cw=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.33/Hertzion-2.33-windows.exe",
+      "size": 116068435,
+      "sha256": "573ee8ece5df853d4cf35263610285631e1cac0c615a08028e32ee5496be3252",
+      "sig": "L5kQQumYD3FhEQ0tefkkkJMpE0fzJQouENuG+7e1CS5ox3EbdkD3YE3/KyzwpErWYBFzZqek3QKlv6y2pqBrDA=="
     },
     "linux-x86_64": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.32/Hertzion-2.32-linux-x86_64",
-      "size": 140926096,
-      "sha256": "7181fe0612b9b97a7857e8b334116c9b12e6335c15b39a2f9c0e44953f3162c4",
-      "sig": "87r04VuT4igx9U5M6FPGvAg7SSVDRkEFM0Apq+AhABYMdODds5+ycS+5mH0ku81VQjHvUE9zGYafgcmDewVzAA=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.33/Hertzion-2.33-linux-x86_64",
+      "size": 140917496,
+      "sha256": "1f776ddfebf57153f754589b0e205171a44888e0b0c4dffebeda6fb597f4cf97",
+      "sig": "tOHoCKkqTt1SGISj6l/VD5pNw4rlcTeJosi7+egNMGEfedr18id9oYIKX2DYneGiW9uCmhuahG4k+wyTM2UBCA=="
     }
   }
 }
