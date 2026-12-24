@@ -1,35 +1,35 @@
 {
-  "version": "2.33",
-  "date": "2026-12-19",
-  "download": "https://github.com/konvlachos/hertzion-updates/releases/tag/v2.33",
+  "version": "2.34",
+  "date": "2026-12-25",
+  "download": "https://github.com/konvlachos/hertzion-updates/releases/tag/v2.34",
   "notes": [
-    "No sound processing any more: Hertzion makes the FM stereo signal and the RDS and leaves the sound as it comes in. The Processing modes, the stereo width and the loudness target are gone",
-    "Kept, because the FM signal needs them: pre-emphasis, the peak limiter, the 15 kHz low-pass and the MPX power limiter (BS.412)",
-    "IF YOU USE the Processing modes: the level on air may change after the update. Check \"Programme audio\" and the deviation; the Log says so at the start. With processing off, the output is the same as in 2.32"
+    "Backup playback skips damaged WAV files. If no file is readable, Hertzion reports the problem instead of getting stuck.",
+    "Changing the song title delay also updates waiting titles. An older title can no longer replace a newer one when you switch to zero delay.",
+    "The MPX power limiter responds faster when loud audio follows silence. The 60-second meter now counts exact seconds."
   ],
   "notes_gr": [
-    "Χωρίς επεξεργασία ήχου πλέον: το Hertzion φτιάχνει το στερεοφωνικό σήμα FM και το RDS και αφήνει τον ήχο όπως έρχεται. Έφυγαν οι τρόποι επεξεργασίας, το εύρος stereo και ο στόχος έντασης",
-    "Έμειναν, γιατί τα χρειάζεται το σήμα FM: προέμφαση, limiter κορυφών, φίλτρο 15 kHz και περιοριστής ισχύος MPX (BS.412)",
-    "ΑΝ ΧΡΗΣΙΜΟΠΟΙΕΙΤΕ τους τρόπους επεξεργασίας: η στάθμη στον αέρα μπορεί να αλλάξει μετά την ενημέρωση. Ελέγξτε τον «Ήχο προγράμματος» και την απόκλιση· το γράφει και το Log στην εκκίνηση. Με κλειστή την επεξεργασία, η έξοδος είναι ίδια με της 2.32"
+    "Η εφεδρική αναπαραγωγή παραλείπει τα κατεστραμμένα αρχεία WAV. Αν δεν υπάρχει αναγνώσιμο αρχείο, το Hertzion αναφέρει το πρόβλημα χωρίς να κολλάει.",
+    "Η αλλαγή της καθυστέρησης των τίτλων ισχύει και για τους τίτλους που περιμένουν. Όταν μηδενίζετε την καθυστέρηση, ένας παλιός τίτλος δεν αντικαθιστά πλέον τον νεότερο.",
+    "Ο περιοριστής ισχύος MPX αντιδρά ταχύτερα όταν μετά από σιωπή ακολουθεί δυνατός ήχος. Η μέτρηση των 60 δευτερολέπτων γίνεται πλέον με ακρίβεια δευτερολέπτου."
   ],
   "files": {
     "windows-setup": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.33/Hertzion-Setup-2.33.exe",
-      "size": 117100829,
-      "sha256": "2a0f962f7362f47ca82e2f645265afb842b80b9bab2635f7b8328c918a85e81a",
-      "sig": "4mecBVKxBVzpZPCmkEMRnYlDpPKXxt8pwAKnH/UgGUWKkm6Fwi2utlLopLYGSqZroGxsiZniU9pERH9NYMZxAg=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.34/Hertzion-Setup-2.34.exe",
+      "size": 117100799,
+      "sha256": "6c5cdd5ea46638641566946af1d13c0c93afa652a2497643ce406584f2e0a0f0",
+      "sig": "3XlioxRB4QKguRtfUs9Bcyquq2qiTqBqDtj6U9Tn3EeRFknNhCaFrj7EERUoiGtdfvKIQ+kn7gyDf7LsTB1HAg=="
     },
     "windows-exe": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.33/Hertzion-2.33-windows.exe",
-      "size": 116068435,
-      "sha256": "573ee8ece5df853d4cf35263610285631e1cac0c615a08028e32ee5496be3252",
-      "sig": "L5kQQumYD3FhEQ0tefkkkJMpE0fzJQouENuG+7e1CS5ox3EbdkD3YE3/KyzwpErWYBFzZqek3QKlv6y2pqBrDA=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.34/Hertzion-2.34-windows.exe",
+      "size": 116068164,
+      "sha256": "2a4e50f5cd36324dcce8b63662a0d12d47d1c7a1a674910c47333f000d635600",
+      "sig": "0XMvV9/cOTflK75SYA16op3V5kgkmMcheutyDhig7CfkPcA4SufecpTMJ7vP1CDdF72/8PdNXtTYGXmt1Js6Bw=="
     },
     "linux-x86_64": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.33/Hertzion-2.33-linux-x86_64",
-      "size": 140917496,
-      "sha256": "1f776ddfebf57153f754589b0e205171a44888e0b0c4dffebeda6fb597f4cf97",
-      "sig": "tOHoCKkqTt1SGISj6l/VD5pNw4rlcTeJosi7+egNMGEfedr18id9oYIKX2DYneGiW9uCmhuahG4k+wyTM2UBCA=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.34/Hertzion-2.34-linux-x86_64",
+      "size": 140922088,
+      "sha256": "82d4035c21c4ef6c5dd1de373cee5cc2bc2cdc557822b3e9ef1557f0a0f2a2e0",
+      "sig": "/emZExaP4kh/OWQFmYmCnP9PX7D0Slks0bTHBEU9JwEMKZqiDfJOSJkSOwCnDBnwP/uBp2VXYfhIS7zhdRjjDQ=="
     }
   }
 }
