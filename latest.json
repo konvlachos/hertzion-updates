@@ -1,35 +1,33 @@
 {
-  "version": "2.34",
+  "version": "2.35",
   "date": "2026-12-25",
-  "download": "https://github.com/konvlachos/hertzion-updates/releases/tag/v2.34",
+  "download": "https://github.com/konvlachos/hertzion-updates/releases/tag/v2.35",
   "notes": [
-    "Backup playback skips damaged WAV files. If no file is readable, Hertzion reports the problem instead of getting stuck.",
-    "Changing the song title delay also updates waiting titles. An older title can no longer replace a newer one when you switch to zero delay.",
-    "The MPX power limiter responds faster when loud audio follows silence. The 60-second meter now counts exact seconds."
+    "Self-check: Hertzion decodes its own output all the time, the way a radio does, and checks the PI, PS, RadioText, eRT, block errors and RDS level against what it sends. No receiver needed; an alert when the output is wrong for 30 seconds (BER monitor tab).",
+    "SNMP monitoring, read only (v1 / v2c): Zabbix, PRTG, LibreNMS or Nagios can read the PI, PS, RadioText, TA, the receiver's errors, the on-air check and the self-check. Off until you switch it on (Automation, Monitoring card)."
   ],
   "notes_gr": [
-    "Η εφεδρική αναπαραγωγή παραλείπει τα κατεστραμμένα αρχεία WAV. Αν δεν υπάρχει αναγνώσιμο αρχείο, το Hertzion αναφέρει το πρόβλημα χωρίς να κολλάει.",
-    "Η αλλαγή της καθυστέρησης των τίτλων ισχύει και για τους τίτλους που περιμένουν. Όταν μηδενίζετε την καθυστέρηση, ένας παλιός τίτλος δεν αντικαθιστά πλέον τον νεότερο.",
-    "Ο περιοριστής ισχύος MPX αντιδρά ταχύτερα όταν μετά από σιωπή ακολουθεί δυνατός ήχος. Η μέτρηση των 60 δευτερολέπτων γίνεται πλέον με ακρίβεια δευτερολέπτου."
+    "Αυτοέλεγχος: το Hertzion αποκωδικοποιεί συνεχώς τη δική του έξοδο όπως ένα ραδιόφωνο και ελέγχει PI, PS, RadioText, eRT, σφάλματα μπλοκ και στάθμη RDS σε σχέση με αυτά που στέλνει. Χωρίς δέκτη· ειδοποίηση όταν η έξοδος είναι λάθος για 30 δευτερόλεπτα (καρτέλα BER).",
+    "Παρακολούθηση με SNMP, μόνο ανάγνωση (v1 / v2c): Zabbix, PRTG, LibreNMS ή Nagios διαβάζουν PI, PS, RadioText, TA, τα σφάλματα του δέκτη, τον έλεγχο στον αέρα και τον αυτοέλεγχο. Ανενεργό μέχρι να το ενεργοποιήσετε (Αυτοματισμοί, κάρτα Παρακολούθηση)."
   ],
   "files": {
     "windows-setup": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.34/Hertzion-Setup-2.34.exe",
-      "size": 117100799,
-      "sha256": "6c5cdd5ea46638641566946af1d13c0c93afa652a2497643ce406584f2e0a0f0",
-      "sig": "3XlioxRB4QKguRtfUs9Bcyquq2qiTqBqDtj6U9Tn3EeRFknNhCaFrj7EERUoiGtdfvKIQ+kn7gyDf7LsTB1HAg=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.35/Hertzion-Setup-2.35.exe",
+      "size": 117133369,
+      "sha256": "d8f649b545f0eedcece259b4c969b7f3631596c6a59e80b509dab797a3fff874",
+      "sig": "zAuWPiNaFhb4qEoh0KPk9gUwOJPwJ02f08LgN4BG6ztYxKmr36M2tflDGRkWWlVXGPIZjDa2mw6+pf/uAVdOAw=="
     },
     "windows-exe": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.34/Hertzion-2.34-windows.exe",
-      "size": 116068164,
-      "sha256": "2a4e50f5cd36324dcce8b63662a0d12d47d1c7a1a674910c47333f000d635600",
-      "sig": "0XMvV9/cOTflK75SYA16op3V5kgkmMcheutyDhig7CfkPcA4SufecpTMJ7vP1CDdF72/8PdNXtTYGXmt1Js6Bw=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.35/Hertzion-2.35-windows.exe",
+      "size": 116100016,
+      "sha256": "ce9345195c18cd3ca0d3797e30f2dbb860252f4bc18d187c4650074605451cf6",
+      "sig": "S99Q64zD33OjACVF6QL4ThraLnfJ8jNGFOWij0upeU7CTVZqUgEfT1P8QqsknOV7Y/lhzjdp+gINKup8RcdqBg=="
     },
     "linux-x86_64": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.34/Hertzion-2.34-linux-x86_64",
-      "size": 140922088,
-      "sha256": "82d4035c21c4ef6c5dd1de373cee5cc2bc2cdc557822b3e9ef1557f0a0f2a2e0",
-      "sig": "/emZExaP4kh/OWQFmYmCnP9PX7D0Slks0bTHBEU9JwEMKZqiDfJOSJkSOwCnDBnwP/uBp2VXYfhIS7zhdRjjDQ=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.35/Hertzion-2.35-linux-x86_64",
+      "size": 140951296,
+      "sha256": "da29fdbd56066b32bbf7d99180ea539c57a2a1d09d4e234d9dbea33f1549f82c",
+      "sig": "LgmOmAU+QxSIBZWOHiJhMwR11nSC+IRiq6SdxxWeV1tYQOVwpkmbIE3WdBhHuw/5xyKqcPbbwGl2itCQyrUwBg=="
     }
   }
 }
