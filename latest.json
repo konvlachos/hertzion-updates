@@ -1,10 +1,10 @@
 {
-  "version": "2.36",
+  "version": "2.37",
   "date": "2026-12-25",
-  "download": "https://github.com/konvlachos/hertzion-updates/releases/tag/v2.36",
+  "download": "https://github.com/konvlachos/hertzion-updates/releases/tag/v2.37",
   "notes": [
-    "Safer remote control: choose which addresses may control Hertzion (Allowed addresses) and set a password; other connections are refused and logged. A red warning shows when the remote control is open to the whole network.",
-    "The test suite now reports every failed check and runs on each change."
+    "Remote control holds up better: a cut or broken UECP frame no longer holds up the commands after it, and an over-long text line is refused without losing the commands that follow it.",
+    "Includes 2.36: choose which addresses may control Hertzion (Allowed addresses) and set a password; other connections are refused and logged."
   ],
   "notes_gr": [
     "Ασφαλέστερος απομακρυσμένος έλεγχος: επιλέξτε ποιες διευθύνσεις μπορούν να ελέγχουν το Hertzion (Επιτρεπόμενες διευθύνσεις) και ορίστε κωδικό· οι υπόλοιπες συνδέσεις απορρίπτονται και καταγράφονται. Κόκκινη προειδοποίηση όταν ο απομακρυσμένος έλεγχος είναι ανοιχτός σε όλο το δίκτυο.",
@@ -12,22 +12,22 @@
   ],
   "files": {
     "windows-setup": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.36/Hertzion-Setup-2.36.exe",
-      "size": 118371027,
-      "sha256": "c46ffb2096d33d161fe3773d6f101ddade5e550ea641f6daa7bc0fb9a0b340da",
-      "sig": "bhK80pEQQlh/sG43JUGsVCKMpzfawiHYKBRuk97Le4IFcqKWgm3btZ0PlBYvVckPJD8YMI7UN3oluvViXHznDQ=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.37/Hertzion-Setup-2.37.exe",
+      "size": 118373370,
+      "sha256": "bf70a6f306704819195f40756ac31b1ca9036f7091b3439c2cea3c6f6098733f",
+      "sig": "oTcIvutgh6QwC7VOw9V9YvU2NPJGr8yW1ER8N39Q2b+UvqaD0AAluWiGVdQX0Ce4r6SDNEt3bXqy/vuM6FZ9BA=="
     },
     "windows-exe": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.36/Hertzion-2.36-windows.exe",
-      "size": 117352281,
-      "sha256": "7993968b74de2fa324fe2ee1d304fb3fe2c93f48df1165593451f0926d570a87",
-      "sig": "GDNleNXFUL1vlsXJMB7InBXDQdxuY82jA8OwJNMcdtL7DJyTklL+fZDVNpEGQJIli7bpzNdS8y254vguinTCBg=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.37/Hertzion-2.37-windows.exe",
+      "size": 117354127,
+      "sha256": "d96fc303fd64ea1966a67d5848d145e73d35af189b8a3577831f248d14067a38",
+      "sig": "tcA3aZJ3IgwC169D051zPl6qJwrNV4AH39FKNi1cqcZGzUKK2ljel3EB4C42k2HUmI99/SPNYO/siC4+uIbICg=="
     },
     "linux-x86_64": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.36/Hertzion-2.36-linux-x86_64",
-      "size": 141388040,
-      "sha256": "04fd349c6dde9720510d0dc94d170c5823fb5bdc84d796e483b90ca2123ffc29",
-      "sig": "FfvpHa4l0HyVByKEqUSe5xgmtlPin0MLD8gxQiRLUfEhurRnhI7Qkk2y9XfNkIhX6DIcTf14wfUpzHrXaI4FCA=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.37/Hertzion-2.37-linux-x86_64",
+      "size": 141389360,
+      "sha256": "c013923dd46777e540614b413fdcc8790e813f0618b411e5620dc0749df9740d",
+      "sig": "FiGdT9PDwaSx7iu3g0ScWGIIEka2DbGqd0ZGh58pBonTlwUWde94iOQvgmJD6bqWiitxPXROJIzIH6lCCrfEBA=="
     }
   }
 }
