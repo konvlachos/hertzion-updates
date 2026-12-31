@@ -1,33 +1,33 @@
 {
-  "version": "2.35",
+  "version": "2.36",
   "date": "2026-12-25",
-  "download": "https://github.com/konvlachos/hertzion-updates/releases/tag/v2.35",
+  "download": "https://github.com/konvlachos/hertzion-updates/releases/tag/v2.36",
   "notes": [
-    "Self-check: Hertzion decodes its own output all the time, the way a radio does, and checks the PI, PS, RadioText, eRT, block errors and RDS level against what it sends. No receiver needed; an alert when the output is wrong for 30 seconds (BER monitor tab).",
-    "SNMP monitoring, read only (v1 / v2c): Zabbix, PRTG, LibreNMS or Nagios can read the PI, PS, RadioText, TA, the receiver's errors, the on-air check and the self-check. Off until you switch it on (Automation, Monitoring card)."
+    "Safer remote control: choose which addresses may control Hertzion (Allowed addresses) and set a password; other connections are refused and logged. A red warning shows when the remote control is open to the whole network.",
+    "The test suite now reports every failed check and runs on each change."
   ],
   "notes_gr": [
-    "Αυτοέλεγχος: το Hertzion αποκωδικοποιεί συνεχώς τη δική του έξοδο όπως ένα ραδιόφωνο και ελέγχει PI, PS, RadioText, eRT, σφάλματα μπλοκ και στάθμη RDS σε σχέση με αυτά που στέλνει. Χωρίς δέκτη· ειδοποίηση όταν η έξοδος είναι λάθος για 30 δευτερόλεπτα (καρτέλα BER).",
-    "Παρακολούθηση με SNMP, μόνο ανάγνωση (v1 / v2c): Zabbix, PRTG, LibreNMS ή Nagios διαβάζουν PI, PS, RadioText, TA, τα σφάλματα του δέκτη, τον έλεγχο στον αέρα και τον αυτοέλεγχο. Ανενεργό μέχρι να το ενεργοποιήσετε (Αυτοματισμοί, κάρτα Παρακολούθηση)."
+    "Ασφαλέστερος απομακρυσμένος έλεγχος: επιλέξτε ποιες διευθύνσεις μπορούν να ελέγχουν το Hertzion (Επιτρεπόμενες διευθύνσεις) και ορίστε κωδικό· οι υπόλοιπες συνδέσεις απορρίπτονται και καταγράφονται. Κόκκινη προειδοποίηση όταν ο απομακρυσμένος έλεγχος είναι ανοιχτός σε όλο το δίκτυο.",
+    "Οι έλεγχοι του προγράμματος αναφέρουν πλέον κάθε αποτυχία και τρέχουν σε κάθε αλλαγή."
   ],
   "files": {
     "windows-setup": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.35/Hertzion-Setup-2.35.exe",
-      "size": 117133369,
-      "sha256": "d8f649b545f0eedcece259b4c969b7f3631596c6a59e80b509dab797a3fff874",
-      "sig": "zAuWPiNaFhb4qEoh0KPk9gUwOJPwJ02f08LgN4BG6ztYxKmr36M2tflDGRkWWlVXGPIZjDa2mw6+pf/uAVdOAw=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.36/Hertzion-Setup-2.36.exe",
+      "size": 118371027,
+      "sha256": "c46ffb2096d33d161fe3773d6f101ddade5e550ea641f6daa7bc0fb9a0b340da",
+      "sig": "bhK80pEQQlh/sG43JUGsVCKMpzfawiHYKBRuk97Le4IFcqKWgm3btZ0PlBYvVckPJD8YMI7UN3oluvViXHznDQ=="
     },
     "windows-exe": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.35/Hertzion-2.35-windows.exe",
-      "size": 116100016,
-      "sha256": "ce9345195c18cd3ca0d3797e30f2dbb860252f4bc18d187c4650074605451cf6",
-      "sig": "S99Q64zD33OjACVF6QL4ThraLnfJ8jNGFOWij0upeU7CTVZqUgEfT1P8QqsknOV7Y/lhzjdp+gINKup8RcdqBg=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.36/Hertzion-2.36-windows.exe",
+      "size": 117352281,
+      "sha256": "7993968b74de2fa324fe2ee1d304fb3fe2c93f48df1165593451f0926d570a87",
+      "sig": "GDNleNXFUL1vlsXJMB7InBXDQdxuY82jA8OwJNMcdtL7DJyTklL+fZDVNpEGQJIli7bpzNdS8y254vguinTCBg=="
     },
     "linux-x86_64": {
-      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.35/Hertzion-2.35-linux-x86_64",
-      "size": 140951296,
-      "sha256": "da29fdbd56066b32bbf7d99180ea539c57a2a1d09d4e234d9dbea33f1549f82c",
-      "sig": "LgmOmAU+QxSIBZWOHiJhMwR11nSC+IRiq6SdxxWeV1tYQOVwpkmbIE3WdBhHuw/5xyKqcPbbwGl2itCQyrUwBg=="
+      "url": "https://github.com/konvlachos/hertzion-updates/releases/download/v2.36/Hertzion-2.36-linux-x86_64",
+      "size": 141388040,
+      "sha256": "04fd349c6dde9720510d0dc94d170c5823fb5bdc84d796e483b90ca2123ffc29",
+      "sig": "FfvpHa4l0HyVByKEqUSe5xgmtlPin0MLD8gxQiRLUfEhurRnhI7Qkk2y9XfNkIhX6DIcTf14wfUpzHrXaI4FCA=="
     }
   }
 }
